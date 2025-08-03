@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Astro Consultation Booking</title>
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Use latest EmailJS SDK v4 from jsDelivr -->
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+</head>
+<body>
+  <div class="container">
+    <h2>Book Your Astro Consultation</h2>
+    <form id="booking-form">
+      <label>Name:</label>
+      <input type="text" name="name" required />
+
+      <label>Date of Birth:</label>
+      <input type="date" name="dob" required />
+
+      <label>Place of Birth:</label>
+      <input type="text" name="birthplace" required />
+
+      <label>Email:</label>
+      <input type="email" name="email" required />
+
+      <label>Phone:</label>
+      <input type="tel" name="phone" required />
+
+      <label>Your Question:</label>
+      <textarea name="message" required></textarea>
+
+      <label>Appointment Date:</label>
+      <input type="date" name="appointment_date" required />
+
+      <label>Appointment Time:</label>
+      <input type="time" name="appointment_time" required />
+
+      <button type="submit">Submit</button>
+      <p id="status-message"></p>
+    </form>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
